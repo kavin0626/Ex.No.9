@@ -545,10 +545,3 @@ The selected autonomous-driving portion of the reference video was analyzed and 
 
 ---
 
-# Conclusion
-
-The experiment demonstrated the use of **prompt engineering for text-to-video generation** by reproducing an autonomous-driving scenario from an existing reference video. Starting with a basic description and progressively adding details about the vehicle, road, traffic, camera perspective, lighting, movement, and environment improved the similarity of the generated video.
-
-The experiment also demonstrated that **specific descriptions of motion and scene composition are particularly important for video generation**, because the AI model must generate not only individual visual elements but also continuous movement between frames.
-
-Although exact reproduction of the original video is difficult, carefully structured prompts can generate visually similar autonomous-driving simulations. Such techniques can be useful for **ADAS education, automotive visualization, simulation, presentations, and future AI-based driving-system research**.
